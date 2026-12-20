@@ -1,2 +1,3 @@
 # contribute?
-merge the pr 
+full guide to github opensource contribution 
+
