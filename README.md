@@ -1,3 +1,2 @@
 # contribute?
-with the PR
-updated new repo link 
+merge the pr 
