@@ -1,4 +1,4 @@
 # contribute?
 full guide to github opensource contribution 
 
-something added
+goodfirstissue.com is best for searching opensourse projects
